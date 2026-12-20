@@ -1,0 +1,63 @@
+body {
+  background-color: rgb(11, 113, 161);
+}
+.container {
+  text-align: center;
+}
+.urlInput {
+  border-radius: 20px;
+  border: none;
+  padding: 10px;
+  width: 300px;
+  border-top: 300px;
+  cursor: text;
+}
+.urlInput:hover {
+  background-color: #c5c9c5;
+}
+.container-Image {
+  border: solid rgb(255, 255, 255) 0.5px;
+  margin: 0 auto 20px auto;
+  display: inline-block;
+  background-color: rgb(250, 131, 131);
+  line-height: 0;
+}
+.btn {
+  background-color: red;
+  color: #fff;
+  border: none;
+  padding: 10px;
+  border-radius: 20px;
+  transition: all 0.5s ease;
+  cursor: pointer;
+}
+.btn:hover {
+  background-color: rgb(255, 162, 0);
+}
+h1 {
+  font-family: Hind Vadodara;
+  color: #fff;
+}
+p {
+  font-family: Hind Vadodara;
+  color: #fff;
+  font-size: large;
+}
+label {
+  font-family: Hind Vadodara;
+  color: #fff;
+}
+footer {
+  text-align: center;
+  margin-top: 350px;
+}
+a {
+  text-decoration: none;
+  color: #fff;
+  font-family: Hind Vadodara;
+}
+img {
+  display: block;
+  width: 300px;
+  height: auto;
+}

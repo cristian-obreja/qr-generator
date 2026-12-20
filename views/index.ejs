@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Baskervville:ital,wght@0,400..700;1,400..700&family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=DynaPuff:wdth,wght@83.9,400..700&family=Hind+Vadodara&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+    <title>QR Code</title>
+  </head>
+  <body>
+    <div class="container">
+      <h1 class="title">Generator Cod QR</h1>
+      <div class="container-Image">
+        <% if (locals.qr_code) { %>
+  <img src="<%=qr_code%>" alt="">
+<% } else { %>
+  <p>Cod QR</p>
+<% } %>
+      </div>
+      <p>Introduceti mai jos URL-ul dorit</p>
+      <form action="/submit" method="POST">
+        <label for="URL">URL:</label>
+        <input
+          type="url"
+          class="urlInput"
+          required
+          placeholder="Introduceti URL-ul"
+          name="url"
+        />
+        <input type="submit" value="Genereaza" class="btn" />
+      </form>
+    </div>
+    <footer>
+      <hr />
+      <a href="https://github.com/cristian-obreja">github</a>
+    </footer>
+  </body>
+</html>
